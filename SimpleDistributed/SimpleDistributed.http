@@ -1,0 +1,6 @@
+@SimpleDistributed_HostAddress = http://localhost:5121
+
+GET {{SimpleDistributed_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
